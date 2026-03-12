@@ -90,4 +90,4 @@ A university Library Management System Backend built with Node.js, Express, and 
    - `PORT`: `10000` (or leave default)
 
 ## Author
-[Your Name]
+Yogesh Kumar Verma.
